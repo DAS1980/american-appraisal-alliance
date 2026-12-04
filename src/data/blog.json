@@ -6,10 +6,36 @@
       "page_pk": "2e2aab7d-a782-4efb-b7fe-7cc7ee719916",
       "page_slug": "blog",
       "page_name": "Appraisal Insights",
-      "post_count": 6
+      "post_count": 7
     }
   ],
   "posts": [
+    {
+      "id": "46e1db03-bf79-4da8-857b-28d2d03c62dd",
+      "page_id": "blog",
+      "page_slug": "blog",
+      "slug": "choosing-an-appraiser-for-divorce",
+      "title": "Choosing an Appraiser for a Divorce in the DFW Metroplex",
+      "excerpt": "When a home is part of a divorce, the appraiser you choose matters. Here is what to look for and the questions to ask before engaging one.",
+      "body_html": "<h1>Choosing an Appraiser for a Divorce in the DFW Metroplex</h1>\n<p>When a marital home must be valued as part of a divorce, the appraisal often becomes a reference point for negotiations, mediation, or the court. Choosing the right appraiser — and setting up the assignment correctly — helps ensure the value is credible, impartial, and suited to how it will be used.</p>\n<p>This article focuses on selecting an appraiser. For the factors that influence value in a divorce, see <a href=\"/blog/divorce-appraisal-property-value-factors/\">What Factors May Affect the Appraisal Value of a Property in Divorce Cases</a>. Nothing here is legal advice; your attorney can advise on the legal aspects of your case.</p>\n<h2 id=\"start-with-the-right-credentials\">Start With the Right Credentials</h2>\n<p>In Texas, real estate appraisers are licensed or certified by the <strong>Texas Appraiser Licensing and Certification Board (TALCB)</strong>. Credential levels include licensed residential, certified residential, and certified general, and each permits different types of assignments. For a home, look for a state-licensed or certified residential appraiser — and confirm the credential is active using TALCB's public license lookup.</p>\n<p>The appraiser should also follow the <strong>Uniform Standards of Professional Appraisal Practice (USPAP)</strong>, which requires impartiality, competency, and adequate support for the conclusions in the report.</p>\n<h2 id=\"look-for-impartiality\">Look for Impartiality</h2>\n<p>In a divorce, an appraiser must not act as an advocate for either spouse. USPAP prohibits appraisers from accepting assignments where the fee or the engagement depends on reaching a predetermined value or a result favorable to one party.</p>\n<p>Ask whether the appraiser has any prior relationship with either party or the property that could create a conflict, and whether any prior services involving the property need to be disclosed.</p>\n<h2 id=\"decide-how-the-appraisal-will-be-engaged\">Decide How the Appraisal Will Be Engaged</h2>\n<p>There are two common approaches, and your attorneys can help you choose:</p>\n<ul><li><strong>A single, jointly engaged appraiser.</strong> Both parties — often through their attorneys — agree on one appraiser and share the report. This can reduce cost and disagreement.</li><li><strong>Separate appraisers.</strong> Each party engages its own appraiser, which sometimes happens when the value is contested.</li></ul>\n<p>Either way, the engagement should clearly identify <strong>the client</strong> (for example, an attorney or the parties), <strong>the intended use</strong>, and <strong>the intended users</strong> of the report.</p>\n<h2 id=\"make-sure-the-assignment-terms-fit-your-case\">Make Sure the Assignment Terms Fit Your Case</h2>\n<p>Before the appraiser begins, confirm:</p>\n<ol><li><strong>The effective date of value.</strong> Some cases call for a current value; others call for a value as of a past date. The appropriate date is a legal and case-specific decision made by the client or the attorneys — not by the appraiser.</li><li><strong>The type of report.</strong> The report should be appropriate for its intended use and intended users.</li><li><strong>The scope of inspection.</strong> A full interior inspection is typical; if access is limited, an <a href=\"/exterior-only-drive-by-appraisal/\">exterior-only appraisal</a> may be discussed, with its limitations stated in the report.</li><li><strong>Access arrangements.</strong> If one spouse lives in the home, access may need to be coordinated through the attorneys.</li><li><strong>Testimony.</strong> If a deposition or court testimony might be needed, discuss it up front; it is usually arranged and billed separately from the appraisal.</li></ol>\n<h2 id=\"questions-to-ask-before-you-engage\">Questions to Ask Before You Engage</h2>\n<ul><li>What is your Texas credential, and is it current?</li><li>How often do you appraise homes in this area and price range?</li><li>Do you have any relationship with either party or the property?</li><li>Can you appraise as of a past effective date if the attorneys require it?</li><li>What will the report include, and who will receive it?</li><li>What is your fee, what does it include, and is testimony billed separately?</li><li>How do you communicate with both parties during the assignment?</li></ul>\n<h2 id=\"why-local-market-knowledge-matters\">Why Local Market Knowledge Matters</h2>\n<p>Values across the Dallas–Fort Worth area vary by city, school district, subdivision, and even street. An appraiser who regularly works in the property's market will be better positioned to select appropriate comparable sales and to recognize local influences on value.</p>\n<h2 id=\"related-reading\">Related Reading</h2>\n<ul><li><a href=\"/divorce-appraisal/\">Divorce appraisals in Dallas–Fort Worth</a></li><li><a href=\"/blog/how-to-read-an-appraisal-report/\">How to Read Your Appraisal Report</a></li></ul>\n<h2 id=\"request-a-divorce-appraisal\">Request a Divorce Appraisal</h2>\n<p>American Appraisal Alliance provides independent, USPAP-compliant residential appraisals for attorneys and homeowners throughout the Dallas–Fort Worth metropolitan area, including current and retrospective assignments for divorce and property division. We respond to appraisal requests within one business day.</p>\n<p><a href=\"/request/\">Request an appraisal</a> online, call <a href=\"tel:+14699364240\">(469) 936-4240</a>, or email <a href=\"mailto:orders@aaarea.net\">orders@aaarea.net</a>.</p>\n<p><em>This article provides general information and is not legal advice. Consult your attorney about the legal aspects of your case.</em></p>",
+      "category": "Divorce Appraisals",
+      "read_time_minutes": 3,
+      "featured_image": "https://americanappraisalalliance.com/images/blog/choosing-an-appraiser-for-divorce/reviewing-property-valuation.jpg",
+      "author": "John Sexton",
+      "tags": [
+        "Divorce Appraisal",
+        "Choosing an Appraiser",
+        "Property Division",
+        "Dallas-Fort Worth"
+      ],
+      "published_at": "2026-12-04T09:00:00-06:00",
+      "updated_at": "2026-12-04T09:00:00-06:00",
+      "meta_description": "What to look for in a divorce appraiser in Dallas–Fort Worth: credentials, impartiality, the right assignment terms, and questions to ask before you engage.",
+      "page_noindex": false,
+      "status": "published",
+      "post_path": "/blog/choosing-an-appraiser-for-divorce/",
+      "das_pipeline": true
+    },
     {
       "id": "a574382c-e15a-47d2-b9f5-71942decca24",
       "page_id": "blog",
